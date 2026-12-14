@@ -4,7 +4,7 @@
 
 A preservation-focused reconstruction of the *Puzzles the Bar* website associated with the television series *How I Met Your Mother*.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/puzzlesthebar.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project recreates the archived website as a static site using modern HTML and CSS. The aim is to retain the original presentation, content, imagery, navigation, and overall layout while replacing obsolete implementation details that are no longer practical in modern browsers.
 
